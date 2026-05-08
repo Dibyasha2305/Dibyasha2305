@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0B1026,25:1B1F3B,50:3A1078,75:4E54C8,100:6C63FF&text=Dibyasha&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20%7C%20Poetry%20%7C%20Generative%20Systems&descAlignY=58"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0D1117,25:1B1F3B,50:3A1078,75:4F46E5,100:60A5FA&text=Dibyasha&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20GenAI%20%7C%20Creative%20Developer&descAlignY=58"/>
 
 <br>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=2500&pause=1000&color=9D7CFF&center=true&vCenter=true&multiline=true&width=900&height=100&lines=Building+AI%2FML+%26+Generative+AI+Systems;Turning+Ideas+into+Intelligent+Experiences;RAG+%7C+NLP+%7C+Local+LLMs+%7C+FastAPI;Developer+by+Logic+%2C+Artist+by+Soul"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=24&duration=3000&pause=1200&color=7C83FD&center=true&vCenter=true&width=900&lines=Building+AI%2FML+and+Generative+AI+Systems;RAG+%7C+LangChain+%7C+FastAPI+%7C+NLP;Creating+Intelligent+and+Creative+Applications;Developer+by+Logic+%2C+Artist+by+Soul"/>
 
-<br>
+<br><br>
 
-<img src="https://komarev.com/ghpvc/?username=Dibyasha2305&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=Dibyasha2305&label=PROFILE+VIEWS&color=7C83FD&style=for-the-badge"/>
 
-<img src="https://img.shields.io/github/followers/Dibyasha2305?style=for-the-badge&color=7C3AED&labelColor=0D1117"/>
+<img src="https://img.shields.io/github/followers/Dibyasha2305?logo=github&style=for-the-badge&color=7C83FD&labelColor=111827"/>
 
-<img src="https://img.shields.io/github/stars/Dibyasha2305?style=for-the-badge&color=7C3AED&labelColor=0D1117"/>
+<img src="https://img.shields.io/github/stars/Dibyasha2305?logo=github&style=for-the-badge&color=7C83FD&labelColor=111827"/>
 
 </div>
 
@@ -20,8 +20,7 @@
 
 <div align="center">
 
-## ✨ *“Some people write poetry with words,*  
-## *I try to write it with systems.”*
+## ✨ Building AI systems that feel practical, intelligent, and human.
 
 </div>
 
@@ -31,43 +30,37 @@
 <tr>
 <td width="58%">
 
-# 🌌 About Me
-
 ```python
 class Dibyasha:
 
     def __init__(self):
 
-        self.role = [
-            "AI/ML Developer",
-            "GenAI Explorer",
-            "Creative Technologist"
+        self.role = "AI/ML & GenAI Developer"
+
+        self.current_work = [
+            "LLM Journey",
+            "RAG Chatbots",
+            "Scam Defense AI"
         ]
 
-        self.building = [
-            "RAG Pipelines",
-            "Local LLM Workflows",
-            "AI-powered Applications",
-            "Intelligent Backend Systems"
-        ]
-
-        self.learning = [
+        self.currently_learning = [
+            "Generative AI",
             "LangChain",
             "FastAPI",
-            "Embeddings",
-            "Prompt Engineering",
-            "ML System Design"
+            "Vector Databases",
+            "Local LLM Workflows"
         ]
 
-        self.personality = [
-            "Developer",
-            "Poetry Writer",
-            "Visual Thinker",
-            "Builder"
+        self.interests = [
+            "NLP",
+            "Computer Vision",
+            "AI Agents",
+            "ML Systems",
+            "Creative Technology"
         ]
 
-    def philosophy(self):
-        return "Build things that feel alive ✨"
+    def vision(self):
+        return "Build intelligent systems with creativity 🚀"
 ```
 
 </td>
@@ -76,11 +69,11 @@ class Dibyasha:
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="100%"/>
+<img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 <br><br>
 
-<img src="https://spotify-github-profile.vercel.app/api/view?uid=31rj7m2m3e4t2f2kqf8i6z7n5vmy&cover_image=true&theme=novatorem&show_offline=false&background_color=0d1117&interchange=true"/>
+<img src="https://github-readme-tech-stack.vercel.app/api/cards?title=Tech+Focus&align=center&titleAlign=center&lineCount=2&theme=tokyonight&line1=rag%2CRAG%2C7C83FD%3Blangchain%2CLangChain%2C7C83FD%3Bfastapi%2CFastAPI%2C7C83FD%3B&line2=ollama%2COllama%2C7C83FD%3Bopencv%2COpenCV%2C7C83FD%3Bpytorch%2CPytorch%2C7C83FD%3B"/>
 
 </div>
 
@@ -90,52 +83,16 @@ class Dibyasha:
 
 ---
 
-# ⚡ Current Universe
+# 🌌 Current Focus
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="33%">
-
-<img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png" width="70"/>
-
-### AI/ML
-
-RAG Systems  
-Local LLMs  
-NLP Pipelines  
-Computer Vision  
-
-</td>
-
-<td align="center" width="33%">
-
-<img src="https://cdn-icons-png.flaticon.com/512/2721/2721297.png" width="70"/>
-
-### Backend
-
-FastAPI  
-Python APIs  
-Automation  
-AI Integrations  
-
-</td>
-
-<td align="center" width="33%">
-
-<img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" width="70"/>
-
-### Creative Side
-
-Poetry  
-Storytelling  
-Visual Design  
-Digital Aesthetics  
-
-</td>
-</tr>
-</table>
+| 🧠 AI/ML | ⚙️ Backend | 🎨 Creative Side |
+|---|---|---|
+| RAG Pipelines | FastAPI APIs | Poetry |
+| Local LLMs | AI Workflows | Storytelling |
+| NLP Systems | ML Deployment | Visual Design |
+| Embeddings | Automation | Creative Coding |
 
 </div>
 
@@ -145,54 +102,46 @@ Digital Aesthetics
 
 <div align="center">
 
-| 🌟 Project | ✨ Description |
+| Project | Description |
 |---|---|
-| 🧠 **LLM Journey** | Exploring RAG, LangChain, embeddings, local LLMs, and AI engineering |
-| 🛡️ **Scam Defense AI** | AI-powered scam detection system using NLP and classification |
-| 📄 **PDF RAG Chatbot** | Intelligent PDF querying system using vector search |
-| 📰 **Fake News Classifier** | NLP-based ML pipeline for misinformation detection |
+| 🧠 **LLM Journey** | Experiments with RAG, embeddings, local LLMs, LangChain, and AI workflows |
+| 🛡️ **Scam Defense AI** | AI-powered scam detection system using NLP and intelligent classification |
+| 📄 **PDF RAG Chatbot** | Retrieval-Augmented chatbot for querying PDFs using vector search |
+| 📰 **Fake News Classifier** | NLP-based misinformation detection using machine learning |
 
 </div>
 
 ---
 
-# 🎨 Tech Stack
+# ⚒️ Languages & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,mysql,c,git,github,vscode&perline=8"/>
+### 💻 Languages
+
+<img src="https://skillicons.dev/icons?i=python,cpp,java,c,mysql"/>
 
 <br><br>
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,mongodb,postgresql,docker,linux&perline=7"/>
+### 🤖 AI / ML
 
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch&perline=2"/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
 
 <br><br>
 
 <img src="https://go-skill-icons.vercel.app/api/icons?i=opencv,sklearn"/>
 
-</div>
+<br><br>
 
----
+### ⚙️ Backend & Databases
 
-# 🌱 Currently Exploring
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,mongodb,postgresql"/>
 
-<div align="center">
+<br><br>
 
-<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge"/>
+### 🛠️ Tools & DevOps
 
-<img src="https://img.shields.io/badge/LangChain-7C3AED?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Ollama-7C3AED?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Vector%20Databases-7C3AED?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/AI%20Agents-7C3AED?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=git,docker,linux,vscode,github"/>
 
 </div>
 
@@ -214,16 +163,34 @@ Digital Aesthetics
 
 ---
 
+# 🌱 Currently Exploring
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/RAG-111827?style=for-the-badge&logo=openai&logoColor=7C83FD"/>
+
+<img src="https://img.shields.io/badge/LangChain-111827?style=for-the-badge&logo=chainlink&logoColor=7C83FD"/>
+
+<img src="https://img.shields.io/badge/Ollama-111827?style=for-the-badge&logo=ollama&logoColor=7C83FD"/>
+
+<img src="https://img.shields.io/badge/FastAPI-111827?style=for-the-badge&logo=fastapi&logoColor=7C83FD"/>
+
+<img src="https://img.shields.io/badge/Vector%20DBs-111827?style=for-the-badge&logo=databricks&logoColor=7C83FD"/>
+
+</div>
+
+---
+
 # 🌐 Connect With Me
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/dibyasha-mishra-3299a7339/" target="_blank">
-<img src="https://skillicons.dev/icons?i=linkedin" width="55"/>
+<img src="https://skillicons.dev/icons?i=linkedin" width="52"/>
 </a>
 
 <a href="mailto:dibyashamishra2021@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" width="55"/>
+<img src="https://skillicons.dev/icons?i=gmail" width="52"/>
 </a>
 
 <br><br>
@@ -236,10 +203,10 @@ Digital Aesthetics
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+### ✨ “Building intelligent systems with creativity.” ✨
 
-<br><br>
+<br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:7C3AED,100:0D1117&height=140&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:60A5FA,50:4F46E5,100:0D1117&height=120&section=footer"/>
 
 </div>
